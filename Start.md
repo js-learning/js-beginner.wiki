@@ -18,3 +18,5 @@ Vous pouvez essayer d'utiliser le modulo %
 Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche la moyenne à la fin.
 
 [Exemple JS dans une page HTML](https://jsbin.com/jomukajapo/edit?html,console,output)
+
+Sur codecademy, je conseille aussi la section sur git. Elle permet de se familiariser avec le versioning. 
