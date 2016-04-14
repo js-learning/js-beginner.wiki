@@ -2,7 +2,6 @@
 
 Pour commencer :  https://www.codecademy.com/fr/learn/javascript
 
-Le plus important : 
 
 Ensuite, avant d'oublier tout ce qu'on vient de voir, le mieux c'est de faire des petits jeux :  
 
