@@ -25,8 +25,6 @@ Demander deux nombres et une opération (* / + - ) et afficher dans la console l
 
  utiliser la fonction prompt pour récupérer des valeurs de l'utilisateur : http://bit.ly/22pZGte
 
-Amélioration : utiliser une interface graphique ! 
-
-https://camo.githubusercontent.com/e3476466324df99603794e4262145041c0c4cc7a/68747470733a2f2f7777772e657665726e6f74652e636f6d2f6c2f4141454153357471364978434d6f474b7857576b5955556f7865796536714c5a5f4338422f696d6167652e706e67
+Amélioration : utiliser une interface graphique ! ![](https://camo.githubusercontent.com/e3476466324df99603794e4262145041c0c4cc7a/68747470733a2f2f7777772e657665726e6f74652e636f6d2f6c2f4141454153357471364978434d6f474b7857576b5955556f7865796536714c5a5f4338422f696d6167652e706e67)
 
 BONUS: Sur codecademy, je conseille aussi la section sur git. Elle permet de se familiariser avec le versioning. 
