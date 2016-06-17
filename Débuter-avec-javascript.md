@@ -19,6 +19,10 @@ Un programme demande de saisir 10 notes ( une par une et de 0 à 20 ) et affiche
 
 [Exemple JS dans une page HTML](https://jsbin.com/jomukajapo/edit?html,console,output)
 
+* Exercice "Devine un chiffre" NIVEAU 1
+
+Le programme demande de deviner un chiffre en 0 et 9 en 2 tentatives
+
 * Exercice Calculette NIVEAU 1
 
 Demander deux nombres et une opération (* / + - ) et afficher dans la console le résultat.
