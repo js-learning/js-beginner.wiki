@@ -60,12 +60,17 @@ for (var i=0; i<10; i++) {
 * while
 
 var compteur;
+
 while (compteur < 5) {
 console.log("compteur : " + compteur);
 }
 
  ` compteur : 0 `
+
  ` compteur : 1 `
+
  ` compteur : 2 `
+
  ` compteur : 3 `
+
  ` compteur : 4 `
