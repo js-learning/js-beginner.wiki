@@ -27,7 +27,7 @@ table[1];
 
 # Functions
 
-function sayHello(name) {
+* function sayHello(name) {
    console.log("Hello " + name + " !");
 }
 
@@ -35,11 +35,36 @@ sayHello("Sam");
 
  ` "Hello Sam !" `
 
-var sayByBy(name) {
-   console.log("ByBy " + name + " !");
+* var function = sayByeBye(name) {
+   console.log("Bye Bye " + name + " !");
 }
 
-sayByBy("Antoine");
+sayByeBye("Antoine");
 
  ` "Bye Bye Antoine !" `
 
+# Loops
+
+* for 
+
+for (var i=0; i<10; i++) {
+  console.log("compteur : " + compteur);
+}
+
+ ` compteur : 0
+ compteur : 1
+ compteur : 2
+ compteur : 3
+ compteur : 4 `
+
+* while
+var compteur;
+while (compteur < 5) {
+console.log("compteur : " + compteur);
+}
+
+ ` compteur : 0
+ compteur : 1
+ compteur : 2
+ compteur : 3
+ compteur : 4 `
