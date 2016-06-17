@@ -86,3 +86,21 @@ console.log("compteur : " + compteur);
  ` compteur : 3 `
 
  ` compteur : 4 `
+
+# Conditions
+
+* if
+
+var result = "La France à gagné !";
+ 
+if (result === "La France à gagné !") {
+
+console.log("Hourra !");
+
+} 
+
+else {
+
+console.log("Oh noon...");
+
+}
