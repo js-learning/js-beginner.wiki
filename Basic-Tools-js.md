@@ -1,6 +1,6 @@
 # Tables
 
-var table = [];
+var table = [ ];
 
 var table = [2, 3, "hello"];
 
@@ -28,7 +28,9 @@ table[1];
 # Functions
 
 * function sayHello(name) {
+
    console.log("Hello " + name + " !");
+
 }
 
 sayHello("Sam");
@@ -36,7 +38,9 @@ sayHello("Sam");
  ` "Hello Sam !" `
 
 * var function = sayByeBye(name) {
+
    console.log("Bye Bye " + name + " !");
+
 }
 
 sayByeBye("Antoine");
@@ -48,13 +52,19 @@ sayByeBye("Antoine");
 * for 
 
 for (var i=0; i<10; i++) {
+
   console.log("compteur : " + compteur);
+
 }
 
  ` compteur : 0 `
+
  ` compteur : 1 `
+
  ` compteur : 2 `
+
  ` compteur : 3 `
+
  ` compteur : 4 `
 
 * while
@@ -62,7 +72,9 @@ for (var i=0; i<10; i++) {
 var compteur;
 
 while (compteur < 5) {
+
 console.log("compteur : " + compteur);
+
 }
 
  ` compteur : 0 `
