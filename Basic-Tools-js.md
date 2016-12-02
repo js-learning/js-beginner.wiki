@@ -8,11 +8,11 @@ table.push("hello again");
 
  ` [2, 3, "hello", "hello again"] `
 
-table.join();
+var table = table.join("");
 
  ` "23hellohello again" `
 
-table.split("");
+var table = table.split("");
 
  ` ["2", "3", "h", "e", "l", "l", "o", "h", "e", "l", "l", "o", " ", "a", "g", "a", "i", "n"] `
 
