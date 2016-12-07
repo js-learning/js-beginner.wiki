@@ -5,8 +5,7 @@
 
 # Exemple 
 
-`
-<p id="test1"> Un premier paragraphe. </p>
+`<p id="test1"> Un premier paragraphe. </p>
 <p id="test2"> Un deuxième paragraphe. </p>
 
 <p> Champs d'input : <input type="text" id="test3" value="Mickey Mouse"></p>
@@ -27,5 +26,4 @@ $(document).ready(function(){
         $("#test3").val("Dolly Duck");
     });
 });
-</script>
-`
+</script>`
