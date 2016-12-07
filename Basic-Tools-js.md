@@ -99,6 +99,12 @@ console.log("Hourra !");
 
 } 
 
+else if ( result === "Match ex aequo !") {
+
+console.log("Zut !")
+
+}
+
 else {
 
 console.log("Oh noon...");
