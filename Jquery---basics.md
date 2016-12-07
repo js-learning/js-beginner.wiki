@@ -5,6 +5,7 @@
 
 # Exemple 
 
+`
 <p id="test1"> Un premier paragraphe. </p>
 <p id="test2"> Un deuxième paragraphe. </p>
 
@@ -27,3 +28,4 @@ $(document).ready(function(){
     });
 });
 </script>
+`
