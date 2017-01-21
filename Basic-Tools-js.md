@@ -1,26 +1,26 @@
-# Tables
+# Les Tableaux
 
-var table = [ ];
+var tableau = [ ];
 
-var table = [2, 3, "hello"];
+var tableau = [2, 3, "hello"];
 
-table.push("hello again");
+tableau.push("hello again");
 
  ` [2, 3, "hello", "hello again"] `
 
-var table = table.join("");
+var tableau = tableau.join("");
 
  ` "23hellohello again" `
 
-var table = table.split("");
+var tableau = tableau.split("");
 
  ` ["2", "3", "h", "e", "l", "l", "o", "h", "e", "l", "l", "o", " ", "a", "g", "a", "i", "n"] `
 
-table.length;
+tableau.length;
 
  ` 18 `
 
-table[1];
+tableau[1];
 
  ` "3" `
 
