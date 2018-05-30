@@ -1,6 +1,6 @@
 # Le langage
 
-Pour commencer :  https://www.codecademy.com/fr/learn/javascript
+Pour commencer :  https://www.codecademy.com/fr/tracks/javascript
 
 
 Ensuite, avant d'oublier tout ce qu'on vient de voir, le mieux c'est de faire des petits jeux :  
