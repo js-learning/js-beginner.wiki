@@ -1,7 +1,8 @@
 # Le langage
 
-Pour commencer :  https://www.codecademy.com/fr/tracks/javascript
-
+Pour commencer :  
+https://www.codecademy.com/fr/tracks/javascript
+https://apprendre-html.3wa.fr/javascript
 
 Ensuite, avant d'oublier tout ce qu'on vient de voir, le mieux c'est de faire des petits jeux :  
 
